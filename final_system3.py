@@ -14,9 +14,9 @@ import os
 # =========================
 # CONFIG
 # =========================
-BOT_TOKEN = "8682243538:AAHCyVgim4EDg-99X0Yt_vCMhsRGEiVciSc"
+BOT_TOKEN = ""
 CHAT_ID = "1721703697"
-API_KEY = "AIzaSyBxpHRRjf7HPl1uOukz833qAG-gG23F9OM"
+API_KEY = ""
 MIC_INDEX = 1
 
 # =========================
