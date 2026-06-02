@@ -8,7 +8,7 @@ import math
 # -------------------------
 # CONFIG
 # -------------------------
-API_KEY = "AIzaSyBxpHRRjf7HPl1uOukz833qAG-gG23F9OM"
+API_KEY = ""
 MIC_INDEX = 1
 
 # -------------------------
